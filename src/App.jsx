@@ -20,7 +20,7 @@ export default function App() {
       <Marquee items={marqueeItems} />
       <Navbar links={navLinks} />
 
-      <Hero photoSrc="/assets/me.jpeg" />
+      <Hero photoSrc="/public/assets/me2.png" />
       <About />
       <Skills />
       <Certificates />
